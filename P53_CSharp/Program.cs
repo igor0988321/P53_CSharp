@@ -1,4 +1,5 @@
 ﻿using System.Text;
+using System.Threading.Channels;
 
 namespace P53_CSharp
 {
@@ -16,6 +17,219 @@ namespace P53_CSharp
             //Console.SetBufferSize(30, 15);
             Console.Clear();
 
+            //01.12.2026
+
+            //            Завдання 1
+            //Користувач вводить із клавіатури число в діапазоні від 1 до 100.Якщо число кратне 3(ділиться на 3 без залишку)
+            //потрібно вивести слово Fizz. Якщо число кратне 5 потрібно вивести слово Buzz. Якщо число кратне 3 і 5 потрібно
+            //вивести Fizz Buzz. Якщо число не кратне не 3 і 5 потрібно вивести саме число.
+            //Якщо користувач ввів значення не в діапазоні від 1 до 100 потрібно вивести повідомлення про помилку.
+
+            //Console.Write("Ведіть число від 1до 100: ");
+            //int num = int.Parse(Console.ReadLine());
+
+            //if (num < 1 || num > 100)
+            //{
+            //    Console.WriteLine("Помилка число повинно бути в діапазоні ід 1 до 100 ");
+
+            //}
+            //else if (num % 3 == 0 && num % 5 == 0)
+            //{
+            //    Console.WriteLine("Fizz Buzz");
+            //}
+            //else if (num % 3 == 0)
+            //{
+            //    Console.WriteLine("Fizz");
+            //}
+            //else if (num % 5 == 0)
+            //{
+            //    Console.WriteLine("Buzz");
+            //}
+            //else
+            //{
+            //    Console.WriteLine(num);
+            //}
+
+
+            //Завдання 2
+            //Користувач вводить із клавіатури два числа. 
+            //    Перше число — це значення, друге число відсоток, який необхідно порахувати. 
+            //    Наприклад, ми ввели з клавіатури 90 і 10.Потрібно вивести на екран 10 відсотків від 90.Результат: 9.
+
+            //Console.Write("Ведіть значення ");
+            //double val = double.Parse(Console.ReadLine());
+
+            //Console.Write("Ведіть відсоток ");
+            //double per = double.Parse(Console.ReadLine());
+
+            //double res = (val * per) / 100;
+            //Console.WriteLine($"Result {res}");
+
+            //Завдання 3
+            //Користувач вводить із клавіатури чотири цифри. 
+            //    Необхідно створити число, що містить ці цифри. 
+            //    Наприклад, якщо з клавіатури введено 1, 5, 7, 8, тоді потрібно сформувати число 1578.
+
+
+            //Console.Write("Ведіть першу цифру: ");
+            //int d1 = int.Parse(Console.ReadLine());
+
+            //Console.Write("Ведіть другу цифру: ");
+            //int d2 = int.Parse(Console.ReadLine());
+
+            //Console.Write("Ведіть третю цифру: ");
+            //int d3 = int.Parse(Console.ReadLine());
+
+            //Console.Write("Ведіть четверту цифру: ");
+            //int d4 = int.Parse(Console.ReadLine());
+
+            //int num = d1 * 1000 + d2 * 100 + d3 * 10 + d4;
+            //Console.WriteLine($"Число {num}");
+
+
+            //Завдання 5
+            //Користувач вводить із клавіатури дату.Додаток має відобразити назву сезону і дня тижня.
+            //    Наприклад, якщо введено 22.12.2021, додаток має відобразити Winter Wednesday.
+
+            //Console.Write("Ведіть дату ");
+            //DateTime date = DateTime.Parse(Console.ReadLine());
+
+            //string season;
+            //int month = date.Month;
+
+            //if (month == 12 || month == 1 || month == 2)
+            //    season = "Winter";
+            //else if (month >= 3 && month <= 5)
+            //    season = "Spring";
+            //else if (month >= 6 && month <= 8)
+            //    season = "Summer";
+            //else
+            //    season = "Autumn";
+
+            //Console.WriteLine($"{season} {date.DayOfWeek}");
+
+
+            //Завдання 6
+            //Користувач вводить із клавіатури показання температури. 
+            //    Залежно від вибору користувача програма переводить температуру з Фаренгейта в Цельсій або навпаки.
+
+
+            //Console.WriteLine("ВЕдіть температуру ");
+            //double temp = double.Parse(Console.ReadLine());
+
+            //Console.WriteLine("1 - З Фаренгейта в Цельсій");
+            //Console.WriteLine("2 - З Цельсія у Фаренгейт");
+
+            //int choice = int.Parse(Console.ReadLine());
+
+            //if (choice == 1)
+            //{
+            //    double cel = (temp - 32) * 5.0 / 9.0;
+            //    Console.WriteLine($"В Цельсіях {cel}");
+            //}
+            //else if (choice == 2)
+            //{
+            //    double far = (temp * 9.0 / 5.0) + 32;
+            //    Console.WriteLine($"в Френгейтах {far}");
+            //}
+            //else { Console.WriteLine("Невірний вибір"); }
+
+            //Завдання 7
+            //Користувач вводить з клавіатури два числа.
+            //    Потрібно показати всі парні числа у вказаному діапазоні. Якщо межі діапазону вказані 
+            //    неправильно, потрібно провести нормалізацію меж. Наприклад, користувач ввів 20 і 11, потрібна 
+            //    нормалізація, після якої початок діапазону стане дорівнювати 11, а кінець 20.
+
+
+            //Console.Write("Ведіть перше число: ");
+            //int start = int.Parse(Console.ReadLine());
+
+            //Console.Write("Ведіть друге число : ");
+            //int end = int.Parse(Console.ReadLine());
+
+            //if(start > end)
+            //{
+            //    int temp = start;
+            //    start = end;
+            //    end = temp;
+            //}
+
+            //Console.WriteLine($"");
+            //Console.WriteLine($"Парні числа від {start} до {end} ");
+            //for ( int i = start; i <= end; i++)
+            //{
+            //    if (i % 2 == 0)
+            //    {
+            //        Console.WriteLine(i + " ");
+            //    }
+            //    Console.WriteLine();
+            //}
+
+            //Завдання 8
+            //Користувач вводить число.Програма повинна визначити, чи є це число числом Армстронга
+            //    (число Армстронга — це таке число, що дорівнює сумі своїх цифр, піднесених до степеня, що дорівнює кількості цих цифр).
+            //    Наприклад, число 153 є числом Армстронга, оскільки 1 ^ 3 + 5 ^ 3 + 3 ^ 3 = 153.\
+
+            //Console.Write("Ведіть число ");
+            //int num = int.Parse(Console.ReadLine());
+
+            //int org = num;
+            //int count = num.ToString().Length;
+            //int sum = 0;
+
+            //while (num > 0)
+            //{
+            //    int digit = num % 10;
+            //    sum += (int)Math.Pow(digit, count);
+            //    num /= 10;
+            //}
+
+            //if (sum == org)
+            //{
+            //    Console.WriteLine($"{org} є числом Армстронга");
+            //}
+            //else
+            //{
+            //    Console.WriteLine($"{org} не є числом Армстронга");
+            //}
+
+
+            //    Завдання 9
+            //Користувач вводить число.Програма повинна визначити, чи є це число досконалим. 
+            //        Досконале число — це число, яке дорівнює сумі всіх своїх дільників, крім самого себе(наприклад, 28 = 1 + 2 + 4 + 7 + 14).
+
+
+            Console.Write("Ведіть число ");
+            int num = int.Parse(Console.ReadLine());
+
+            if(num <= 1)
+            {
+                Console.WriteLine($"{num} не є досконалим числом");
+                return;
+            }
+
+            int sum = 0;
+
+            for( int i = 1; i <= num / 2; i++)
+            {
+                if(num % i == 0)
+                {
+                    sum += i;
+                }
+            }
+
+            if(sum == num)
+            {
+                Console.WriteLine($"{num}  є досконалим числом");
+            }
+            else
+            {
+                Console.WriteLine($"{num} не є досконалим числом");
+            }
+
+            ////////////////////////////////////////////////////////////////////////////////////
+            ///01.12.2026
+            ///
             //int a = 2;
             //Int32 b = 3;
 
@@ -138,16 +352,16 @@ namespace P53_CSharp
             //Console.WriteLine($"Sum: {sum}\nProd: {prod}\nMin: {min}\nMax: {max}");
 
 
-            int a = int.Parse(Console.ReadLine());
-            int b = int.Parse(Console.ReadLine());
-            for (int i = a; i <= b; i++)
-            {
-                for (int j = 0; j < i; j++)
-                {
-                    Console.Write($"{i} ");
-                }
-                Console.Write("\n");
-            }
+            //int a = int.Parse(Console.ReadLine());
+            //int b = int.Parse(Console.ReadLine());
+            //for (int i = a; i <= b; i++)
+            //{
+            //    for (int j = 0; j < i; j++)
+            //    {
+            //        Console.Write($"{i} ");
+            //    }
+            //    Console.Write("\n");
+            //}
 
 
             Console.Read();
