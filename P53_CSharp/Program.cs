@@ -11,11 +11,229 @@ namespace P53_CSharp
             Console.InputEncoding = Encoding.UTF8;
             Console.Title = "P53 C#";
 
-            Console.ForegroundColor = ConsoleColor.Yellow;
-            Console.BackgroundColor = ConsoleColor.Blue;
+            Console.ForegroundColor = ConsoleColor.Green;
+            Console.BackgroundColor = ConsoleColor.Black;
             //Console.SetWindowSize(30, 15);
             //Console.SetBufferSize(30, 15);
             Console.Clear();
+
+
+
+            //03.12.2026
+
+            //1
+
+            //double[] A = new double[5];
+            //double[,] B = new double[3, 4];
+            //Random rand = new Random();
+
+            //Console.WriteLine("Ведіть 5 елементів ");
+            //for (int i = 0; i < A.Length; i++)
+            //{
+            //    A[i] = double.Parse(Console.ReadLine());
+            //}
+
+            //for (int i = 0; i < 3; i++)
+            //{
+            //    for (int j = 0; j < 4; j++)
+            //    {
+            //        B[i, j] = Math.Round(rand.NextDouble() * 20 - 10, 2);
+            //    }
+            //}
+
+            //Console.WriteLine("Масив А" + string.Join(" ", A));
+
+            //for (int i = 0; i < 3; i++)
+            //{
+            //    for (int j = 0; j < 4; j++)
+            //    {
+            //        Console.Write($"{B[i, j],8:F2}");
+            //    }
+            //    Console.WriteLine();
+            //}
+
+
+            //double max = A[0];
+            //double min = A[0];
+            //double sum = 0;
+            //double prod = 0;
+            //double sumEven = 0;
+            //double sumOdd = 0;
+
+            //foreach (double val in A)
+            //{
+            //    if (val > max)
+            //    {
+            //        max = val;
+            //    }
+            //    if (val < min)
+            //    {
+            //        min = val;
+            //    }
+            //    sum += val;
+            //    prod *= val;
+            //    if (val % 2 == 0)
+            //    {
+            //        sumEven += val;
+            //    }
+            //}
+
+            //for (int i = 0; i < 3; i++)
+            //{
+            //    for (int j = 0; j < 4; j++)
+            //    {
+            //        double val = B[i, j];
+            //        if (val > max)
+            //        {
+            //            max = val;
+            //        }
+            //        if (val < min)
+            //        {
+            //            min = val;
+            //        }
+            //        sum += val;
+            //        prod += val;
+            //        if (j % 2 == 0)
+            //        {
+            //            sumOdd += val;
+            //        }
+            //    }
+
+            //    Console.WriteLine($"\nЗагальний максимум: {max}");
+            //    Console.WriteLine($"Загальний мінімум: {min}");
+            //    Console.WriteLine($"Загальна сума: {sum:F2}");
+            //    Console.WriteLine($"Загальний добуток: {prod:F2}");
+            //    Console.WriteLine($"Сума парних елементів A: {sumEven}");
+            //    Console.WriteLine($"Сума елементів непарних стовпців B: {sumOdd:F2}");
+
+            //3
+
+            //Console.WriteLine("Ведіть рядок ");
+            //string input = Console.ReadLine();
+
+            //Console.WriteLine("Ведіть ключ зсуву ");
+            //int key = int.Parse(Console.ReadLine());
+
+            //char[] buff = input.ToCharArray();
+
+            //for (int i = 0; i < buff.Length; i++)
+            //{
+            //    char let = buff[i];
+            //    if (char.IsLetter(let))
+            //    {
+            //        char set = char.IsUpper(let) ? 'A' : 'a';
+            //        buff[i] = (char)(((let - set + key) % 26 + 26) % 26 + set);
+            //    }
+            //}
+
+            //string encrypt = new string(buff);
+
+            //char[] debuff = encrypt.ToCharArray();
+
+            //for(int i = 0;i < debuff.Length;i++)
+            //{
+            //    char let = debuff[i];
+            //    if(char.IsLetter(let))
+            //    {
+            //        char set = char.IsUpper(let) ? 'A' : 'a';
+            //        debuff[i] = (char)(((let - set - key) % 26 + 26) % 26 + set);
+            //    }
+            //}
+
+            //string decrypt = new string(debuff);
+
+            //Console.WriteLine($"Зашифрований текст: {encrypt}");
+            //Console.WriteLine($"Розшифрований текст: {decrypt}");
+
+            //5
+
+            //Console.Write("Ведіть вираз ");
+            //string text = Console.ReadLine().Replace(" ", "");
+
+            //text = text.Replace("+", " + ").Replace("-", " - ");
+
+            //string[] tok = text.Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
+
+            //int res = 0;
+            //int sign = 1;
+
+            //foreach (string s in tok)
+            //{
+            //    if (s == "+")
+            //    {
+            //        sign = 1;
+            //    }
+            //    else if (s == "-")
+            //    {
+            //        sign = -1;
+            //    }
+            //    else
+            //    {
+            //        res += sign * int.Parse(s);
+            //    }
+            //}
+
+            //Console.WriteLine($"Результат {res}");
+
+
+            //6
+
+            //Console.WriteLine("Веідть текст ");
+            //string text = Console.ReadLine();
+
+            //char[] chars = text.ToCharArray();
+            //bool newSent = true;
+
+            //for (int i = 0; i < chars.Length; i++)
+            //{
+            //    if (newSent && char.IsLetter(chars[i]))
+            //    {
+            //        chars[i] = char.ToUpper(chars[i]);
+            //        newSent = false;
+            //    }
+            //    else if (chars[i] == '.' || chars[i] == '!' || chars[i] == '?')
+            //    {
+            //        newSent = true;
+            //    }
+            //}
+
+            //Console.WriteLine("Результат");
+            //Console.WriteLine(new string(chars));
+
+
+            //7
+
+            string text = @"To be, or not to be, that is the question,
+Whether 'tis nobler in the mind to suffer
+The slings and arrows of outrageous fortune,
+Or to take arms against a sea of troubles,
+And by opposing end them? To die: to sleep;
+No more; and by a sleep to say we end
+The heart-ache and the thousand natural shocks
+That flesh is heir to, 'tis a consummation
+Devoutly to be wish'd. To die, to sleep";
+            string word = "die";
+            int count = 0;
+
+            char[] sep = { ' ', ',', '.', ':', ';', '!', '?', '\n', '\r' };
+            string[] words = text.Split(sep, StringSplitOptions.RemoveEmptyEntries);
+
+            string star = new string('*', word.Length);
+
+            string res = text;
+
+            foreach (string wor in words)
+            {
+                if(wor.Equals(word, StringComparison.OrdinalIgnoreCase))
+                {
+                    count++;
+                    res = res.Replace(wor, star);
+                }
+            }
+
+            Console.WriteLine("Результат:" + res);
+            Console.WriteLine($"\nСтатистика:\n{count} заміни слова {word}.");
+
 
             //02.12.2026
 
@@ -112,19 +330,19 @@ namespace P53_CSharp
             //Console.WriteLine(arr.Length);
 
 
-            string s = "mama . . . . papa baba";
+            // string s = "mama . . . . papa baba";
             //Console.WriteLine(s.PadLeft(10, '.'));
             //Console.WriteLine(s.PadRight(10, '.'));
             //Console.WriteLine($"{s:10}");
             //Console.WriteLine($"{s:-10}");
-            var t = s.Split("!?,. ", StringSplitOptions.RemoveEmptyEntries);
-            foreach (var item in t)
-            {
-                Console.WriteLine(item);
-            }
+            //var t = s.Split("!?,. ", StringSplitOptions.RemoveEmptyEntries);
+            //foreach (var item in t)
+            //{
+            //    Console.WriteLine(item);
+            //}
 
-            s += " mama";
-            Console.WriteLine(s);
+            //s += " mama";
+            //Console.WriteLine(s);
 
             //01.12.2026
 
@@ -474,6 +692,7 @@ namespace P53_CSharp
 
 
             Console.Read();
+            }
         }
     }
-}
+
