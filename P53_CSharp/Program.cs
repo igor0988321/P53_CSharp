@@ -18,6 +18,24 @@ namespace P53_CSharp
             Console.Clear();
 
 
+            //08.12.2026
+
+            //7
+
+            Matrix m = new Matrix(3, 4);
+
+            m.Input(1, 20);
+
+            m.Print();
+
+            Console.WriteLine(m.Max);
+
+            Console.WriteLine(m.Min);
+
+
+
+
+
 
             //03.12.2026
 
@@ -203,36 +221,36 @@ namespace P53_CSharp
 
             //7
 
-            string text = @"To be, or not to be, that is the question,
-Whether 'tis nobler in the mind to suffer
-The slings and arrows of outrageous fortune,
-Or to take arms against a sea of troubles,
-And by opposing end them? To die: to sleep;
-No more; and by a sleep to say we end
-The heart-ache and the thousand natural shocks
-That flesh is heir to, 'tis a consummation
-Devoutly to be wish'd. To die, to sleep";
-            string word = "die";
-            int count = 0;
+            //            string text = @"To be, or not to be, that is the question,
+            //Whether 'tis nobler in the mind to suffer
+            //The slings and arrows of outrageous fortune,
+            //Or to take arms against a sea of troubles,
+            //And by opposing end them? To die: to sleep;
+            //No more; and by a sleep to say we end
+            //The heart-ache and the thousand natural shocks
+            //That flesh is heir to, 'tis a consummation
+            //Devoutly to be wish'd. To die, to sleep";
+            //            string word = "die";
+            //            int count = 0;
 
-            char[] sep = { ' ', ',', '.', ':', ';', '!', '?', '\n', '\r' };
-            string[] words = text.Split(sep, StringSplitOptions.RemoveEmptyEntries);
+            //            char[] sep = { ' ', ',', '.', ':', ';', '!', '?', '\n', '\r' };
+            //            string[] words = text.Split(sep, StringSplitOptions.RemoveEmptyEntries);
 
-            string star = new string('*', word.Length);
+            //            string star = new string('*', word.Length);
 
-            string res = text;
+            //            string res = text;
 
-            foreach (string wor in words)
-            {
-                if(wor.Equals(word, StringComparison.OrdinalIgnoreCase))
-                {
-                    count++;
-                    res = res.Replace(wor, star);
-                }
-            }
+            //            foreach (string wor in words)
+            //            {
+            //                if(wor.Equals(word, StringComparison.OrdinalIgnoreCase))
+            //                {
+            //                    count++;
+            //                    res = res.Replace(wor, star);
+            //                }
+            //            }
 
-            Console.WriteLine("Результат:" + res);
-            Console.WriteLine($"\nСтатистика:\n{count} заміни слова {word}.");
+            //            Console.WriteLine("Результат:" + res);
+            //            Console.WriteLine($"\nСтатистика:\n{count} заміни слова {word}.");
 
 
             //02.12.2026
