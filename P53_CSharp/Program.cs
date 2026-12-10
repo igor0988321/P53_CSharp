@@ -18,19 +18,44 @@ namespace P53_CSharp
             Console.Clear();
 
 
+            //10.11.2026
+
+
+            Console.WriteLine("Ведіть вираз ");
+            string input = Console.ReadLine();
+
+            try
+            {
+                Expression exp = new Expression(input);
+                bool res = exp.Eval();
+
+                Console.WriteLine($"Результат {res.ToString().ToLower()}");
+            }
+            catch (FormatException ex)
+            {
+
+                Console.WriteLine(ex.Message);
+            }
+            catch (Exception ex)
+            {
+
+                Console.WriteLine(ex.Message);
+            }
+
+
             //08.12.2026
 
             //7
 
-            Matrix m = new Matrix(3, 4);
+            //Matrix m = new Matrix(3, 4);
 
-            m.Input(1, 20);
+            //m.Input(1, 20);
 
-            m.Print();
+            //m.Print();
 
-            Console.WriteLine(m.Max);
+            //Console.WriteLine(m.Max);
 
-            Console.WriteLine(m.Min);
+            //Console.WriteLine(m.Min);
 
 
 
