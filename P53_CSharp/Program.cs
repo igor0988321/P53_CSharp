@@ -18,29 +18,52 @@ namespace P53_CSharp
             Console.Clear();
 
 
+            //15.12.2026
+
+
+
+            ReadingBooks List = new ReadingBooks();
+
+            List += new Books("jhfgf", 555);
+            List += new Books("lfmvnbvbbv", 32112555);
+            List += new Books("jmncbvcccvvcvcvccv", 098555);
+            List += new Books("aaaf", 55);
+
+
+            List.Print();
+
+            Console.WriteLine(List[0]);
+            Console.WriteLine(List["jhfgf"]);
+            Console.WriteLine(List["aa"]);
+
+
+            List -= new Books("jhfgf", 0);
+
+            List.Print();
+
             //10.11.2026
 
 
-            Console.WriteLine("Ведіть вираз ");
-            string input = Console.ReadLine();
+            //Console.WriteLine("Ведіть вираз ");
+            //string input = Console.ReadLine();
 
-            try
-            {
-                Expression exp = new Expression(input);
-                bool res = exp.Eval();
+            //try
+            //{
+            //    Expression exp = new Expression(input);
+            //    bool res = exp.Eval();
 
-                Console.WriteLine($"Результат {res.ToString().ToLower()}");
-            }
-            catch (FormatException ex)
-            {
+            //    Console.WriteLine($"Результат {res.ToString().ToLower()}");
+            //}
+            //catch (FormatException ex)
+            //{
 
-                Console.WriteLine(ex.Message);
-            }
-            catch (Exception ex)
-            {
+            //    Console.WriteLine(ex.Message);
+            //}
+            //catch (Exception ex)
+            //{
 
-                Console.WriteLine(ex.Message);
-            }
+            //    Console.WriteLine(ex.Message);
+            //}
 
 
             //08.12.2026
