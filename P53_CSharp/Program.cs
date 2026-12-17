@@ -1,5 +1,6 @@
 ﻿using System.Text;
 using System.Threading.Channels;
+using System.Xml;
 
 namespace P53_CSharp
 {
@@ -21,20 +22,45 @@ namespace P53_CSharp
             //17.12.2026
 
 
-            List<Product> products = new List<Product>
+
+            Document[] documents = new Document[]
             {
-                new Electronics("iphone", 2000m),
-                new Electronics("samsung", 1000m),
-                new Furniture("chair", 500),
-                new Furniture("sofa", 5000)
+                new Report("Фінанси " , "Petrik"),
+                new Invoice("idh", "Step", 1235m),
+                new Invoice("idh", "", 8300m)
             };
 
-            foreach(var product in products)
+            foreach(Document doc  in documents)
             {
-                decimal discount = product.CalculateDiscount();
-                decimal final = product.Price - discount;
-                Console.WriteLine($"Товар {product.Name, -10} | Ціна {product.Price, 6} | Знижка {discount, 6} | До сплати {final, 6}");
+                try
+                {
+                    doc.Print();
+                }
+                catch (InvalidData ex)
+                {
+
+                    Console.WriteLine(ex.Message);
+                }
             }
+
+
+
+            /////////////////////////////////////////////
+
+            //List<Product> products = new List<Product>
+            //{
+            //    new Electronics("iphone", 2000m),
+            //    new Electronics("samsung", 1000m),
+            //    new Furniture("chair", 500),
+            //    new Furniture("sofa", 5000)
+            //};
+
+            //foreach(var product in products)
+            //{
+            //    decimal discount = product.CalculateDiscount();
+            //    decimal final = product.Price - discount;
+            //    Console.WriteLine($"Товар {product.Name, -10} | Ціна {product.Price, 6} | Знижка {discount, 6} | До сплати {final, 6}");
+            //}
 
 
 
