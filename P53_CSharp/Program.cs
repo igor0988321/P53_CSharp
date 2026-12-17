@@ -18,28 +18,57 @@ namespace P53_CSharp
             Console.Clear();
 
 
+            //17.12.2026
+
+
+            List<Product> products = new List<Product>
+            {
+                new Electronics("iphone", 2000m),
+                new Electronics("samsung", 1000m),
+                new Furniture("chair", 500),
+                new Furniture("sofa", 5000)
+            };
+
+            foreach(var product in products)
+            {
+                decimal discount = product.CalculateDiscount();
+                decimal final = product.Price - discount;
+                Console.WriteLine($"Товар {product.Name, -10} | Ціна {product.Price, 6} | Знижка {discount, 6} | До сплати {final, 6}");
+            }
+
+
+
+            //////////////////////////////
+
+            //Course c = new Course("C#", 40);
+            //OnlineCourse oc = new OnlineCourse("C++", 60, "Step");
+
+            //Console.WriteLine(c);
+            //Console.WriteLine(oc);
+
+
             //15.12.2026
 
 
 
-            ReadingBooks List = new ReadingBooks();
+            //ReadingBooks List = new ReadingBooks();
 
-            List += new Books("jhfgf", 555);
-            List += new Books("lfmvnbvbbv", 32112555);
-            List += new Books("jmncbvcccvvcvcvccv", 098555);
-            List += new Books("aaaf", 55);
-
-
-            List.Print();
-
-            Console.WriteLine(List[0]);
-            Console.WriteLine(List["jhfgf"]);
-            Console.WriteLine(List["aa"]);
+            //List += new Books("jhfgf", 555);
+            //List += new Books("lfmvnbvbbv", 32112555);
+            //List += new Books("jmncbvcccvvcvcvccv", 098555);
+            //List += new Books("aaaf", 55);
 
 
-            List -= new Books("jhfgf", 0);
+            //List.Print();
 
-            List.Print();
+            //Console.WriteLine(List[0]);
+            //Console.WriteLine(List["jhfgf"]);
+            //Console.WriteLine(List["aa"]);
+
+
+            //List -= new Books("jhfgf", 0);
+
+            //List.Print();
 
             //10.11.2026
 
