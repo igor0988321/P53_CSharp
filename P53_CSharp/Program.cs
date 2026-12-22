@@ -18,30 +18,49 @@ namespace P53_CSharp
             //Console.SetBufferSize(30, 15);
             Console.Clear();
 
+            //22.12.2026
+
+
+            Group group = new Group();
+
+           
+            foreach (Student item in group)
+            {
+                Console.WriteLine(item);
+            }
+
+            group.Sort(new DateComparer());
+            group.Sort(new StudentCardComparer());
+
+            Console.WriteLine();
+            foreach (Student item in group)
+            {
+                Console.WriteLine(item);
+            }
 
             //17.12.2026
 
 
 
-            Document[] documents = new Document[]
-            {
-                new Report("Фінанси " , "Petrik"),
-                new Invoice("idh", "Step", 1235m),
-                new Invoice("idh", "", 8300m)
-            };
+            //Document[] documents = new Document[]
+            //{
+            //    new Report("Фінанси " , "Petrik"),
+            //    new Invoice("idh", "Step", 1235m),
+            //    new Invoice("idh", "", 8300m)
+            //};
 
-            foreach(Document doc  in documents)
-            {
-                try
-                {
-                    doc.Print();
-                }
-                catch (InvalidData ex)
-                {
+            //foreach(Document doc  in documents)
+            //{
+            //    try
+            //    {
+            //        doc.Print();
+            //    }
+            //    catch (InvalidData ex)
+            //    {
 
-                    Console.WriteLine(ex.Message);
-                }
-            }
+            //        Console.WriteLine(ex.Message);
+            //    }
+            //}
 
 
 
