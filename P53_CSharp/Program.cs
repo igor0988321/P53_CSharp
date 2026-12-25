@@ -18,25 +18,30 @@ namespace P53_CSharp
             //Console.SetBufferSize(30, 15);
             Console.Clear();
 
+            //25.12.2026
+
+            WarOfWorlds game = new WarOfWorlds(5);
+            game.StartGame();
+
             //22.12.2026
 
 
-            Group group = new Group();
+            //Group group = new Group();
 
-           
-            foreach (Student item in group)
-            {
-                Console.WriteLine(item);
-            }
 
-            group.Sort(new DateComparer());
-            group.Sort(new StudentCardComparer());
+            //foreach (Student item in group)
+            //{
+            //    Console.WriteLine(item);
+            //}
 
-            Console.WriteLine();
-            foreach (Student item in group)
-            {
-                Console.WriteLine(item);
-            }
+            //group.Sort(new DateComparer());
+            //group.Sort(new StudentCardComparer());
+
+            //Console.WriteLine();
+            //foreach (Student item in group)
+            //{
+            //    Console.WriteLine(item);
+            //}
 
             //17.12.2026
 
